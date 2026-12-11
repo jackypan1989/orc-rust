@@ -46,7 +46,7 @@ num = "0.4.1"
 prost = "0.13"
 snafu = "0.8"
 snap = "1.1"
-zstd = "0.13"
+zstd = "0.14"
 
 # async support
 async-trait = { version = "0.1.77", optional = true }
